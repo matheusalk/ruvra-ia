@@ -1,0 +1,14 @@
+{
+  "name": "ruvra",
+  "owner": { "name": "Ruvra" },
+  "metadata": { "description": "Habilidade e conexão MCP do Ruvra para Claude Code e Codex." },
+  "plugins": [
+    {
+      "name": "ruvra",
+      "source": "./plugins/ruvra",
+      "description": "Configura e opera o Ruvra (CRM com agentes de IA): entrevista de configuração inicial, mapa do funil, agentes SDR, secretária e interação, e testes com clientes simulados.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

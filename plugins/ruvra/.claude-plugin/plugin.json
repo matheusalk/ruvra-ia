@@ -1,0 +1,9 @@
+{
+  "name": "ruvra",
+  "version": "1.0.0",
+  "description": "Configura e opera o Ruvra pelas ferramentas MCP ruvra_*: configuração inicial por entrevista, funil, agentes de IA e testes com clientes simulados.",
+  "author": { "name": "Ruvra" },
+  "homepage": "https://ruvra.tech",
+  "license": "MIT",
+  "keywords": ["crm", "whatsapp", "instagram", "agentes", "sdr", "mcp"]
+}

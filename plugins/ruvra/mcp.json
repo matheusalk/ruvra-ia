@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ruvra": {
+      "type": "streamable-http",
+      "url": "https://ruvra.tech/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://ruvra.tech/oauth/autorizar",
+            "tokenUrl": "https://ruvra.tech/api/oauth/token",
+            "registrationUrl": "https://ruvra.tech/api/oauth/registrar",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["ruvra"]
+          }
+        }
+      }
+    }
+  }
+}

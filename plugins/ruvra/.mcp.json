@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "ruvra": { "type": "http", "url": "https://ruvra.tech/api/mcp" }
+  }
+}

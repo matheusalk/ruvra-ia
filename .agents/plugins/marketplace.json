@@ -1,0 +1,11 @@
+{
+  "name": "ruvra",
+  "plugins": [
+    {
+      "name": "ruvra",
+      "source": { "source": "local", "path": "./plugins/ruvra" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
