@@ -1,7 +1,7 @@
 # Instala a habilidade e a conexão do Ruvra no Claude Code e/ou no Codex (Windows).
 # Rode de dentro da pasta do repositório: powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1
 $ErrorActionPreference = "Continue"
-$Repo = "SEU-USUARIO/ruvra-ia"
+$Repo = "matheusalk/ruvra-ia"
 $Mcp = "https://ruvra.tech/api/mcp"
 $Skill = Join-Path (Split-Path $PSScriptRoot -Parent) "plugins\ruvra\skills\ruvra"
 $Fez = $false

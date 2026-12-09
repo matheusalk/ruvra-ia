@@ -2,7 +2,7 @@
 # Instala a habilidade e a conexão do Ruvra no Claude Code e/ou no Codex.
 # Rode de dentro da pasta do repositório: bash instalar/instalar.sh
 set -euo pipefail
-REPO="SEU-USUARIO/ruvra-ia"
+REPO="matheusalk/ruvra-ia"
 MCP="https://ruvra.tech/api/mcp"
 AQUI="$(cd "$(dirname "$0")/.." && pwd)"
 SKILL="$AQUI/plugins/ruvra/skills/ruvra"

@@ -21,7 +21,7 @@ Copie o prompt de [PROMPT-DE-INSTALACAO.md](PROMPT-DE-INSTALACAO.md) e cole no C
 **Claude Code**
 
 ```bash
-claude plugin marketplace add SEU-USUARIO/ruvra-ia
+claude plugin marketplace add matheusalk/ruvra-ia
 claude plugin install ruvra@ruvra
 ```
 
@@ -30,7 +30,7 @@ claude plugin install ruvra@ruvra
 ```bash
 codex mcp add ruvra --url https://ruvra.tech/api/mcp
 codex mcp login ruvra
-git clone --depth 1 https://github.com/SEU-USUARIO/ruvra-ia
+git clone --depth 1 https://github.com/matheusalk/ruvra-ia
 cp -R ruvra-ia/plugins/ruvra/skills/ruvra ~/.codex/skills/ruvra
 ```
 

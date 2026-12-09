@@ -9,7 +9,7 @@ Peça permissão à pessoa antes de rodar cada comando abaixo e diga o que ele f
 Plugin (traz a habilidade e a conexão juntas):
 
 ```bash
-claude plugin marketplace add SEU-USUARIO/ruvra-ia
+claude plugin marketplace add matheusalk/ruvra-ia
 claude plugin install ruvra@ruvra
 ```
 

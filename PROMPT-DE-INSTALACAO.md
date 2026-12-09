@@ -8,16 +8,16 @@ Instale e configure o Ruvra para mim, nesta ordem:
 1. Descubra se você é o Claude Code ou o Codex. Antes de cada comando, me diga o que ele faz e espere o meu ok.
 
 2. Se você é o Claude Code, rode:
-   claude plugin marketplace add SEU-USUARIO/ruvra-ia
+   claude plugin marketplace add matheusalk/ruvra-ia
    claude plugin install ruvra@ruvra
    Se der erro, use a alternativa: claude mcp add --scope user --transport http ruvra https://ruvra.tech/api/mcp
-   e copie a pasta plugins/ruvra/skills/ruvra de https://github.com/SEU-USUARIO/ruvra-ia para ~/.claude/skills/ruvra
+   e copie a pasta plugins/ruvra/skills/ruvra de https://github.com/matheusalk/ruvra-ia para ~/.claude/skills/ruvra
 
 3. Se você é o Codex, rode:
    codex mcp add ruvra --url https://ruvra.tech/api/mcp
    codex mcp login ruvra
-   e copie a pasta plugins/ruvra/skills/ruvra de https://github.com/SEU-USUARIO/ruvra-ia para ~/.codex/skills/ruvra
-   (por exemplo: git clone --depth 1 https://github.com/SEU-USUARIO/ruvra-ia e copiar a pasta).
+   e copie a pasta plugins/ruvra/skills/ruvra de https://github.com/matheusalk/ruvra-ia para ~/.codex/skills/ruvra
+   (por exemplo: git clone --depth 1 https://github.com/matheusalk/ruvra-ia e copiar a pasta).
 
 4. Nunca me peça chave, senha ou token: o acesso é pelo login do Ruvra, que abre no navegador na primeira vez. Eu entro e clico em Permitir.
 
