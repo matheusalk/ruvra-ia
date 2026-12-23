@@ -2,6 +2,10 @@
 
 Objetivo: entender o negócio tão bem quanto o melhor vendedor da empresa, e deixar tudo gravado no Ruvra. Faça os blocos em ordem, 2 ou 3 perguntas por vez. Antes de perguntar, leia o que já existe (`empresa`, `itens-comerciais`, `funis`, `agentes`, `ruvra_memoria`) e pule o que já está respondido.
 
+**Não é um questionário.** Primeiro peça o material de uma vez (site, tabela, prints, FAQ), preencha o que ele responde e mostre para a pessoa confirmar. Pergunte só o que faltou. Uma empresa com bom material responde a metade das perguntas abaixo sem digitar.
+
+**A ficha depende do tipo do agente.** Os campos citados aqui são os nomes na ficha; cada tipo tem os seus. Se o tipo ainda não foi escolhido, guarde a resposta em `ruvra_memoria` e grave na ficha na Fase D, seguindo `agentes.md`.
+
 Ao fim de cada bloco: resumo de 3 a 5 tópicos, OK da pessoa, gravação no lugar indicado.
 
 ## Bloco 1. A empresa
@@ -17,7 +21,7 @@ Grava em: `empresa` (dados cadastrais, `sobreONegocio`).
 6. Garantia, troca, cancelamento, reembolso.
 7. O diferencial real, e com quem o cliente compara (concorrente, fazer sozinho, não fazer nada), com a resposta honesta para cada um.
 
-Grava em: `empresa` (`oQueVende`, diferencial), `itens-comerciais` (preço em centavos), ficha do agente (`produtos[]`, `alternativas`, `mecanismo`).
+Grava em: `empresa` (`oQueVende`, diferencial), `itens-comerciais` (preço em centavos), ficha do agente (Vendedor: `produtos[]`, `alternativas[]`, `mecanismo`; Secretária: `servicos[]`; SDR: `precoNaConversa`, `faixaDePreco`).
 
 ## Bloco 3. Para quem vende
 8. Cliente ideal (perfil, momento, região) e quem NÃO é cliente (o que desqualifica).
@@ -25,7 +29,7 @@ Grava em: `empresa` (`oQueVende`, diferencial), `itens-comerciais` (preço em ce
 10. O que ela já tentou antes e por que não funcionou.
 11. Quem decide e quem paga (a própria pessoa, o cônjuge, o sócio, o chefe).
 
-Grava em: `empresa` (`paraQuem`), ficha (`clienteIdeal`, `clienteNaoIdeal`, `dores[]`, `tentativas[]`).
+Grava em: `empresa` (`paraQuem`), ficha (SDR e Vendedor: `clienteIdeal`, `clienteNaoIdeal`; só Vendedor: `dores[]`, `desejos`, `medos`, `tentativas[]`).
 
 ## Bloco 4. Como o cliente chega e conversa
 12. De onde vêm os leads (anúncio, Instagram, indicação, Google, site) e por qual canal falam (WhatsApp, Direct, chat do site).
@@ -33,7 +37,7 @@ Grava em: `empresa` (`paraQuem`), ficha (`clienteIdeal`, `clienteNaoIdeal`, `dor
 14. As objeções mais comuns (preço, "vou pensar", "preciso falar com alguém", confiança, tempo) e a resposta que funciona de verdade. Para cada uma: o que ela costuma esconder.
 15. Provas que podem ser usadas: depoimentos autorizados, números, fotos, casos parecidos.
 
-Grava em: ficha (`origens[]`, `objecoes[]`, `provas[]`), `respostas-rapidas`.
+Grava em: `respostas-rapidas` e ficha (perguntas frequentes: `assuntos[]` no SDR e na Interação, `faq[]` na Secretária, detalhes do produto no catálogo para o Vendedor; `objecoes[]` no SDR e no Vendedor; `origens[]` e `provas[]` só no Vendedor).
 
 ## Bloco 5. O caminho da venda (vira o funil)
 16. Do primeiro contato ao pagamento: quais passos acontecem, em ordem.
@@ -57,7 +61,7 @@ Grava em: `disponibilidade`, `agendas`, `links-de-agendamento`, ficha da secret�
 26. O que nunca pode ser dito ou prometido (prazo, desconto, diagnóstico, garantia de resultado). Regras do conselho profissional ou legais da área.
 27. Quando passar para uma pessoa (irritação, desconto, reclamação, valor alto, pedido de humano) e o que dizer ao cliente nessa hora.
 
-Grava em: `empresa` (`regrasSempre`, `regrasNunca`), ficha (`comoFala`, `expressoesQueUsa`, `frasesReais[]`, `palavrasProibidas`, `quandoPassar`, `mensagemPassagem`).
+Grava em: `empresa` (`regrasSempre`, `regrasNunca`, só o que vale para todos os agentes), ficha (`comoFala`, `frasesReais[]`, `quandoPassar` em todos; `mensagemPassagem` no Vendedor e na Secretária; `expressoesQueUsa` e `palavrasProibidas` só no Vendedor; `evitar` no SDR e na Interação).
 
 ## Bloco 8. Metas
 28. O principal resultado agora: vender mais, responder mais rápido, organizar o funil, recuperar leads parados.

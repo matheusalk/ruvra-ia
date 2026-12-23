@@ -31,7 +31,7 @@ Regras de bom desenho:
 2. **Critérios do avanço:** `ruvra_propor` tipo `CONFIGURAR_AVANCO` com {pipelineId, contexto, criterios: {"<id da etapa>": "critério de entrada"}, ligar: true}. O contexto descreve o negócio em 2 ou 3 frases. Escreva o critério como fato observável na conversa, não como intenção ("disse que pagou e mandou o comprovante", não "está interessado").
 3. **Funil do canal:** `ruvra_propor` tipo `FUNIL_DO_CANAL` para cada canal conectado (os leads daquele canal entram neste funil).
 4. **Responsáveis:** `regras-de-responsavel` e `equipes`, conforme o Bloco 5.
-5. **Follow-up:** uma configuração por funil (`follow-up-passos`). Pergunte quantas tentativas, o intervalo e o tom. Retomada boa traz algo novo (uma informação, uma pergunta simples), nunca só "e aí, conseguiu ver?". Leia a seção do manual: `ruvra_comecar` com secao "follow-up".
+5. **Follow-up:** uma configuração por funil, nos campos da etapa de Follow-up (`etapas`): liga, mensagens dentro das 24 h, limite e dias até Perdido. Cada etapa comum diz depois de quanto tempo sem resposta o lead entra. `follow-up-passos` são só os templates de depois das 24 h (pagos, com template aprovado). Pergunte quantas tentativas, o intervalo e o tom. Retomada boa traz algo novo (uma informação, uma pergunta simples), nunca só "e aí, conseguiu ver?". Leia a seção do manual: `ruvra_comecar` com secao "follow-up".
 6. Se a pessoa pedir aprovação no MCP, a proposta fica PENDENTE: avise que ela aprova na Visão geral do CRM.
 
 ## 3. Confira depois de alguns dias

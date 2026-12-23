@@ -21,6 +21,17 @@ claude mcp add --scope user --transport http ruvra https://ruvra.tech/api/mcp
 
 Depois de instalar, a pessoa precisa **reiniciar o Claude Code** (ou abrir uma sessão nova) para as ferramentas aparecerem. Em `/mcp`, o servidor `ruvra` deve aparecer; se pedir autenticação, ela escolhe `ruvra` e entra.
 
+## Atualizar
+
+O Claude Code não atualiza plugins de terceiros sozinho. Para receber as correções:
+
+```bash
+claude plugin marketplace update ruvra
+claude plugin update ruvra@ruvra
+```
+
+No Codex (ou sem plugin), baixe o repositório de novo e copie a pasta da habilidade por cima. Reinicie depois.
+
 ## Codex
 
 ```bash

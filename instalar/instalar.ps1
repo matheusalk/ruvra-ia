@@ -1,4 +1,4 @@
-# Instala a habilidade e a conexão do Ruvra no Claude Code e/ou no Codex (Windows).
+﻿# Instala a habilidade e a conexão do Ruvra no Claude Code e/ou no Codex (Windows).
 # Rode de dentro da pasta do repositório: powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1
 $ErrorActionPreference = "Continue"
 $Repo = "matheusalk/ruvra-ia"
@@ -15,8 +15,11 @@ function Copiar-Habilidade($Destino) {
 if (Get-Command claude -ErrorAction SilentlyContinue) {
   Write-Output "== Claude Code"
   claude plugin marketplace add $Repo
-  if ($LASTEXITCODE -eq 0) { claude plugin install ruvra@ruvra }
-  if ($LASTEXITCODE -ne 0) {
+  # Já cadastrado: só atualiza a lista. Quem decide se deu certo é a instalação.
+  if ($LASTEXITCODE -ne 0) { claude plugin marketplace update ruvra }
+  claude plugin install ruvra@ruvra
+  if ($LASTEXITCODE -eq 0) { claude plugin update ruvra@ruvra }
+  else {
     Write-Output "Plugin indisponível; instalando conexão e habilidade separadas."
     claude mcp add --scope user --transport http ruvra $Mcp
     Copiar-Habilidade (Join-Path $HOME ".claude\skills\ruvra")

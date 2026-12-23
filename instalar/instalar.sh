@@ -10,7 +10,10 @@ fez=0
 
 if command -v claude >/dev/null 2>&1; then
   echo "== Claude Code"
-  if claude plugin marketplace add "$REPO" && claude plugin install ruvra@ruvra; then
+  # Já cadastrado: só atualiza a lista. Quem decide se deu certo é a instalação.
+  claude plugin marketplace add "$REPO" || claude plugin marketplace update ruvra || true
+  if claude plugin install ruvra@ruvra; then
+    claude plugin update ruvra@ruvra || true
     echo "Plugin ruvra instalado (habilidade + conexão)."
   else
     echo "Plugin indisponível; instalando conexão e habilidade separadas."

@@ -34,8 +34,9 @@ Nada é criado antes de entender o negócio. A configuração tem quatro fases, 
 - Grave notas curtas em `ruvra_memoria` começando por "Contexto da empresa:" (uma por assunto, sem dados de clientes).
 
 **Fase D. Agentes de IA e testes** (`referencias/agentes.md` e `referencias/simulacoes.md`)
-- Escolha o tipo de cada agente com a pessoa: **SDR** (o principal: qualifica, decide e marca; na maioria das empresas quem fecha é uma pessoa), **Secretária** (agenda, políticas e informações, sem vender) ou **Interação** (Direct e comentários do Instagram, curto e vivo).
-- Preencha a ficha campo a campo com o que veio da entrevista (não no texto livre).
+- Escolha o tipo de cada agente com a pessoa: **SDR** (o principal: qualifica, decide e marca; na maioria das empresas quem fecha é uma pessoa), **Secretária** (agenda, políticas e informações, sem vender), **Vendedor** (apresenta a oferta e fecha), **Interação** (Direct do Instagram, curto e vivo) ou **Livre** (só quando nenhum serve).
+- **Cada tipo lê só os campos da ficha dele.** Confira os nomes em `ruvra_comecar` secao "montagem de agentes" antes de gravar: campo de outro tipo é ignorado sem erro.
+- Preencha a ficha campo a campo com o que veio da entrevista (não no texto livre), cada fato num lugar só.
 - Teste com os clientes simulados do tipo do agente, leia o relatório, corrija uma coisa por vez e teste de novo. Meta: nota acima de 80, sem nota baixa em "Parecer gente", e nenhuma objeção frequente sem solução.
 
 No fim: checklist final, o que fica para a pessoa fazer na tela (conectar WhatsApp e Instagram, convidar a equipe, pagamentos, logo) e a rotina diária (`ruvra_comecar` secao "rotina").
